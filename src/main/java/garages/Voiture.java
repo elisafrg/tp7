@@ -97,17 +97,14 @@ public class Voiture {
 	 */
 
 	public void imprimeStationnements(PrintStream out) {
-			Map<Garage, List<Stationnement>> parGarage = new LinkedHashMap<>();
+		for (Garage g : garagesVisites()) {
+			out.println(g + ":");
 			for (Stationnement s : myStationnements) {
-				parGarage.computeIfAbsent(s.getGarageVisite(), k -> new ArrayList<>()).add(s);
-			}
-
-			for (Map.Entry<Garage, List<Stationnement>> entry : parGarage.entrySet()) {
-				out.println(entry.getKey() + ":");
-				for (Stationnement s : entry.getValue()) {
-					out.println("\t" + s);
+				if (s.getGarageVisite().equals(g)) {
+					out.println("\t" + s); // appelle implicitement s.toString()
 				}
 			}
+		}
 	}
 
 }
