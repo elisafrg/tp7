@@ -11,11 +11,11 @@
         <!-- On configure le plugin permettant d'exécuter directement le programme avec maven -->
         <!-- On pourra exécuter le programme avec : 'mvn exec:java' -->
         <exec.mainClass>garages.Main</exec.mainClass>
-      <maven.compiler.release>21</maven.compiler.release>
+      <maven.compiler.release>27</maven.compiler.release>
       <!-- Versions des dépendances -->
       <junit.jupiter.version>5.11.4</junit.jupiter.version>
       <surefire.version>2.22.2</surefire.version>
-      <lombok.version>1.18.38</lombok.version>
+      <lombok.version>1.18.48</lombok.version>
     </properties>
 
     <build>
